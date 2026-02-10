@@ -1,3 +1,3 @@
 Welcome to the portfolio wiki!
 
-[[Gitチートシート]]
+[[Git Cheatsheet]]
