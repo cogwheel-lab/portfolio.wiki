@@ -2,11 +2,11 @@
 ```
 git update-index --assume-unchanged path/to/file
 ```
-**元に戻す**
+#### 元に戻す
 ```
 git update-index --no-assume-unchanged path/to/file
 ```
-**現在assume-unchangedになっているファイル一覧**
+#### 現在assume-unchangedになっているファイル一覧
 ```
 git ls-files -v | grep '^h'
 ```
@@ -15,7 +15,7 @@ git ls-files -v | grep '^h'
 
 ### ネストされたリポジトリの操作
 
-**別の場所にあるリポジトリをpullする**
+#### 別の場所にあるリポジトリをpullする
 ```
 git -C /path/to/repository pull
 ```
