@@ -1,3 +1,18 @@
+### コミットキャンセルしたらファイル消しちゃった😭の復旧方法
+```
+git reflog
+```
+#### そのコミットの内容を確認
+```
+git show e866754:gemini.md
+```
+
+#### 内容が表示されたら、ファイルに書き戻す
+```
+git show e866754:gemini.md > gemini.md
+```
+---
+
 ### 特定のファイルを監視対象から外す
 ```
 git update-index --assume-unchanged path/to/file
